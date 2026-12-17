@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UNHABIT</title>
+<meta name="description" content="UNHABIT — شاشة رئيسية لأندرويد تغيّر أماكن الأيقونات لتكسر العادات التلقائية. Launcher Android qui casse les automatismes.">
+<meta name="theme-color" content="#0E1726">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230E1726'/%3E%3Crect x='6' y='6' width='8' height='8' rx='2' fill='%23D4A85A'/%3E%3Crect x='18' y='18' width='8' height='8' rx='2' fill='%23D4A85A'/%3E%3Crect x='18' y='6' width='8' height='8' rx='2' fill='%23324058'/%3E%3C/svg%3E">
+<style>
+:root{--bg:#0E1726;--card:#16213A;--line:#24314d;--gold:#D4A85A;--text:#F1EBDD;--muted:#A8B0C2}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.7 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Arabic",Tahoma,sans-serif}
+.wrap{max-width:680px;margin:0 auto;padding:0 22px}
+header{display:flex;align-items:center;justify-content:space-between;padding:20px 0}
+.brand{color:var(--gold);letter-spacing:.14em;font-size:13px;font-weight:700}
+.lang button{background:none;border:1px solid var(--line);color:var(--muted);border-radius:999px;padding:6px 14px;font:inherit;font-size:14px;cursor:pointer}
+.lang button.on{border-color:var(--gold);color:var(--text)}
+.hero{padding:36px 0 28px}
+.eyebrow{color:var(--gold);font-size:13px;letter-spacing:.08em;text-transform:uppercase;margin:0 0 10px}
+h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(38px,9vw,56px);line-height:1.12;margin:0 0 18px;font-weight:700}
+[lang=ar] h1,[dir=rtl] h1{font-family:inherit;line-height:1.35}
+.lead{color:var(--muted);margin:0 0 28px}
+.dl{display:inline-flex;align-items:center;gap:12px;background:var(--gold);color:#1a1408;text-decoration:none;font-weight:700;border-radius:999px;padding:16px 28px;font-size:18px}
+.dl svg{width:22px;height:22px}
+.meta{color:var(--muted);font-size:14px;margin-top:12px}
+.grid{display:grid;gap:12px;margin:34px 0}
+.card{background:var(--card);border-radius:18px;padding:18px 20px}
+.card h3{margin:0 0 4px;font-size:17px}
+.card p{margin:0;color:var(--muted);font-size:15.5px}
+h2{font-size:22px;margin:46px 0 14px}
+.safe{border:1px solid var(--gold);border-radius:18px;padding:20px 22px;background:linear-gradient(180deg,rgba(212,168,90,.08),transparent)}
+.safe h2{margin-top:0}
+.safe ul{margin:0;padding-inline-start:20px;color:var(--muted)}
+.safe li{margin:6px 0}
+.safe b{color:var(--text)}
+ol.steps{list-style:none;padding:0;margin:0;counter-reset:s}
+ol.steps li{counter-increment:s;position:relative;padding-inline-start:46px;margin:0 0 18px}
+ol.steps li::before{content:counter(s);position:absolute;inset-inline-start:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--card);color:var(--gold);font-weight:700;display:grid;place-items:center;font-size:15px}
+ol.steps b{display:block}
+ol.steps span{color:var(--muted);font-size:15.5px}
+q{color:var(--text);font-weight:600;quotes:"«\00a0" "\00a0»"}
+[dir=rtl] q{quotes:"«" "»"}
+.note{color:var(--muted);font-size:15px}
+details{background:var(--card);border-radius:14px;padding:14px 18px;margin:10px 0}
+summary{cursor:pointer;font-weight:600}
+details p{color:var(--muted);font-size:15.5px;margin:10px 0 0}
+code{font-size:12.5px;word-break:break-all;color:var(--muted)}
+footer{margin:56px 0 40px;color:var(--muted);font-size:14px;border-top:1px solid var(--line);padding-top:20px}
+[data-l]{display:none}
+html[lang=ar] [data-l=ar],html[lang=fr] [data-l=fr]{display:revert}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <span class="brand">UNHABIT</span>
+  <div class="lang"><button type="button" data-set="ar">العربية</button> <button type="button" data-set="fr">Français</button></div>
+</header>
+
+<section class="hero">
+  <p class="eyebrow"><span data-l="ar">شاشة رئيسية لأندرويد</span><span data-l="fr">Écran d'accueil pour Android</span></p>
+  <h1><span data-l="ar">عادات أقل،<br>قرارات أكثر.</span><span data-l="fr">Moins d'automatismes,<br>plus de choix.</span></h1>
+  <p class="lead">
+    <span data-l="ar">نفتح الهاتف عشرات المرات في اليوم دون أن نقرّر ذلك فعلاً: الإبهام يعرف مكان الأيقونة. UNHABIT يغيّر أماكن أيقوناتك باستمرار، ويضيف وقفة قصيرة قبل التطبيقات التي تختارها، ليعود فتح أي تطبيق قراراً تتخذه أنت.</span>
+    <span data-l="fr">On ouvre son téléphone des dizaines de fois par jour sans vraiment le décider : le pouce connaît le chemin. UNHABIT change sans cesse la place de vos icônes et ajoute une courte pause avant les apps que vous choisissez, pour qu'ouvrir une app redevienne une décision.</span>
+  </p>
+  <a class="dl" href="unhabit.apk" download>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M6 10l6 6 6-6M4 21h16"/></svg>
+    <span data-l="ar">تنزيل التطبيق</span><span data-l="fr">Télécharger l'app</span>
+  </a>
+  <p class="meta">
+    <span data-l="ar">الإصدار 1.8.0 · 38.1 ميغابايت · أندرويد 10 أو أحدث · مجاني</span>
+    <span data-l="fr">Version 1.8.0 · 38,1 Mo · Android 10 ou plus récent · gratuit</span>
+  </p>
+</section>
+
+<div class="grid">
+  <div class="card"><h3><span data-l="ar">أيقونات لا تبقى في مكانها</span><span data-l="fr">Des icônes qui ne restent pas en place</span></h3>
+    <p><span data-l="ar">يُعاد ترتيبها عند فتح القفل، وعند العودة إلى الشاشة الرئيسية، وكل بضع ثوانٍ. لا مكان «معتاد» بعد اليوم.</span><span data-l="fr">Elles changent de place au déverrouillage, au retour à l'accueil et toutes les quelques secondes. Plus de place « habituelle ».</span></p></div>
+  <div class="card"><h3><span data-l="ar">وقفة قبل التطبيقات التي تختارها</span><span data-l="fr">Une pause avant les apps de votre choix</span></h3>
+    <p><span data-l="ar">تنفّس، ذِكر، لغز، عملية حسابية… تحدٍّ قصير قبل فتح التطبيقات التي تستهلك وقتك، مع زر «لا، أتراجع».</span><span data-l="fr">Respiration, dhikr, devinette, calcul… une courte épreuve avant les apps qui vous prennent du temps, avec un bouton « Non, je renonce ».</span></p></div>
+  <div class="card"><h3><span data-l="ar">لا منع ولا حرمان</span><span data-l="fr">Rien n'est interdit</span></h3>
+    <p><span data-l="ar">كل تطبيقاتك تبقى في متناولك. الهاتف والرسائل لا تخضع لأي وقفة أبداً.</span><span data-l="fr">Toutes vos apps restent accessibles. Téléphone et messages ne sont jamais soumis à une pause.</span></p></div>
+</div>
+
+<section class="safe" id="safe">
+  <h2><span data-l="ar">هل التطبيق آمن؟ نعم.</span><span data-l="fr">L'app est-elle sûre ? Oui.</span></h2>
+  <ul>
+    <li data-l="ar"><b>لا يملك إذن الوصول إلى الإنترنت أصلاً</b>: لا شيء يمكنه مغادرة هاتفك، ويمكنك التأكد من ذلك في إعدادات الهاتف › التطبيقات › UNHABIT › الأذونات.</li>
+    <li data-l="fr"><b>Il n'a même pas l'autorisation d'accéder à Internet</b> : rien ne peut quitter votre téléphone. Vous pouvez le vérifier dans Paramètres › Applications › UNHABIT › Autorisations.</li>
+    <li data-l="ar"><b>لا حساب، ولا إعلانات، ولا تتبّع.</b> إعداداتك تبقى في هاتفك فقط.</li>
+    <li data-l="fr"><b>Ni compte, ni publicité, ni suivi.</b> Vos réglages restent sur votre téléphone.</li>
+    <li data-l="ar"><b>لا يقرأ رسائلك ولا صورك ولا شاشتك.</b> الإحصائيات اختيارية ولا تعمل إلا إذا سمحت بها أنت.</li>
+    <li data-l="fr"><b>Il ne lit ni vos messages, ni vos photos, ni votre écran.</b> Les statistiques sont facultatives et n'existent que si vous les autorisez.</li>
+    <li data-l="ar"><b>هذه الصفحة أيضاً</b> لا تستعمل أي أداة تتبّع ولا ملفات تعريف الارتباط.</li>
+    <li data-l="fr"><b>Cette page non plus</b> n'utilise ni traceur ni cookie.</li>
+  </ul>
+</section>
+
+<h2><span data-l="ar">لماذا تظهر تحذيرات عند التثبيت؟</span><span data-l="fr">Pourquoi des avertissements à l'installation ?</span></h2>
+<p class="note">
+  <span data-l="ar">لأن UNHABIT لا يأتي من متجر Google Play، يعرض أندرويد تحذيرات عامة تظهر مع <b>كل</b> تطبيق يُثبَّت من ملف، أياً كان. هي لا تعني أن في التطبيق خطراً، بل فقط أن Google لم يفحصه بنفسه. هذه هي الخطوات كاملة:</span>
+  <span data-l="fr">Comme UNHABIT ne vient pas du Google Play Store, Android affiche des avertissements génériques, les mêmes pour <b>toute</b> app installée depuis un fichier. Ils ne signalent aucun danger : seulement que Google ne l'a pas examinée lui-même. Voici toutes les étapes :</span>
+</p>
+<ol class="steps">
+  <li><b><span data-l="ar">اضغط «تنزيل التطبيق»</span><span data-l="fr">Touchez « Télécharger l'app »</span></b>
+    <span data-l="ar">قد يقول المتصفح إن هذا النوع من الملفات قد يضرّ بجهازك. اختر <q>تنزيل على أي حال</q> (Télécharger quand même).</span>
+    <span data-l="fr">Le navigateur peut prévenir que ce type de fichier peut endommager l'appareil. Choisissez <q>Télécharger quand même</q>.</span></li>
+  <li><b><span data-l="ar">افتح الملف بعد اكتمال التنزيل</span><span data-l="fr">Ouvrez le fichier une fois téléchargé</span></b>
+    <span data-l="ar">في أول مرة يطلب أندرويد السماح للمتصفح بتثبيت التطبيقات: اضغط <q>الإعدادات</q>، ثم فعّل <q>السماح من هذا المصدر</q>، ثم ارجع.</span>
+    <span data-l="fr">La première fois, Android demande d'autoriser le navigateur à installer des apps : touchez <q>Paramètres</q>, activez <q>Autoriser cette source</q>, puis revenez.</span></li>
+  <li><b><span data-l="ar">اضغط «تثبيت»</span><span data-l="fr">Touchez « Installer »</span></b>
+    <span data-l="ar">قد تظهر رسالة من Play Protect لأنه لا يعرف التطبيق. اختر <q>مزيد من التفاصيل</q> ثم <q>تثبيت على أي حال</q> (Installer quand même). إن عرض عليك فحص التطبيق فيمكنك قبول ذلك.</span>
+    <span data-l="fr">Play Protect peut afficher un message, simplement parce qu'il ne connaît pas l'app. Choisissez <q>Plus d'infos</q> puis <q>Installer quand même</q>. S'il propose d'analyser l'app, vous pouvez accepter.</span></li>
+  <li><b><span data-l="ar">افتح UNHABIT واتبع المقدّمة</span><span data-l="fr">Ouvrez UNHABIT et suivez l'introduction</span></b>
+    <span data-l="ar">في آخرها اجعله تطبيق الشاشة الرئيسية، ثم اضغط زر الشاشة الرئيسية: ستجد الأيقونات قد غيّرت أماكنها.</span>
+    <span data-l="fr">À la fin, choisissez-le comme écran d'accueil, puis appuyez sur le bouton Accueil : vos icônes ont changé de place.</span></li>
+</ol>
+<p class="note"><span data-l="ar">تختلف أسماء الأزرار قليلاً من هاتف لآخر، لكن الخطوات نفسها.</span><span data-l="fr">Les noms des boutons varient un peu d'un téléphone à l'autre, mais les étapes sont les mêmes.</span></p>
+
+<h2><span data-l="ar">أسئلة</span><span data-l="fr">Questions</span></h2>
+<details><summary><span data-l="ar">كيف أعود إلى الشاشة الرئيسية القديمة؟</span><span data-l="fr">Comment revenir à mon ancien écran d'accueil ?</span></summary>
+  <p><span data-l="ar">في أي وقت: إعدادات UNHABIT › «تغيير تطبيق الشاشة الرئيسية»، أو إعدادات الهاتف › التطبيقات › التطبيقات التلقائية › تطبيق الشاشة الرئيسية. ويمكنك حذف UNHABIT كأي تطبيق آخر.</span><span data-l="fr">À tout moment : Réglages d'UNHABIT › « Changer d'écran d'accueil », ou Paramètres › Applications › Applications par défaut › Application d'écran d'accueil. Et UNHABIT se désinstalle comme n'importe quelle app.</span></p></details>
+<details><summary><span data-l="ar">رفض أندرويد إذن الإحصائيات، ماذا أفعل؟</span><span data-l="fr">Android refuse l'accès aux statistiques ?</span></summary>
+  <p><span data-l="ar">هي حماية من أندرويد 13 وما بعده للتطبيقات المثبّتة من ملف. افتح إعدادات الهاتف › التطبيقات › UNHABIT، واضغط على النقاط الثلاث في الأعلى، واختر «السماح بالإعدادات المقيّدة»، ثم فعّل الإذن من جديد. الخطوات مشروحة أيضاً داخل التطبيق.</span><span data-l="fr">C'est une protection d'Android 13 et plus pour les apps installées depuis un fichier. Ouvrez Paramètres › Applications › UNHABIT, touchez les trois points en haut, choisissez « Autoriser les paramètres restreints », puis réactivez l'accès. Les étapes sont aussi expliquées dans l'app.</span></p></details>
+<details><summary><span data-l="ar">كيف أحدّث التطبيق؟</span><span data-l="fr">Comment mettre à jour ?</span></summary>
+  <p><span data-l="ar">نزّل الملف من هذه الصفحة من جديد وثبّته فوق النسخة الحالية: تبقى كل إعداداتك.</span><span data-l="fr">Retéléchargez le fichier depuis cette page et installez-le par-dessus : tous vos réglages sont conservés.</span></p></details>
+<details><summary><span data-l="ar">كيف أتأكد أن الملف لم يُعدَّل؟</span><span data-l="fr">Comment vérifier que le fichier n'a pas été modifié ?</span></summary>
+  <p><span data-l="ar">بصمة SHA-256 للإصدار 1.8.0:</span><span data-l="fr">Empreinte SHA-256 de la version 1.8.0 :</span><br><code>84a8aab9cce8de71703aa7d932f334fa4d354cae4d580b40d4ee4221e18cced4</code></p></details>
+
+<footer>UNHABIT 1.8.0 · <span data-l="ar">صُنع ليساعدك على استعادة وقتك.</span><span data-l="fr">Fait pour vous aider à reprendre votre temps.</span></footer>
+</div>
+<script>
+(function(){
+  var html=document.documentElement;
+  function set(l){html.lang=l;html.dir=l==='ar'?'rtl':'ltr';
+    document.querySelectorAll('.lang button').forEach(function(b){b.classList.toggle('on',b.dataset.set===l)});}
+  var nav=(navigator.language||'').slice(0,2);
+  set(location.hash==='#fr'?'fr':location.hash==='#ar'?'ar':(nav==='fr'?'fr':'ar'));
+  document.querySelectorAll('.lang button').forEach(function(b){b.onclick=function(){set(b.dataset.set)}});
+})();
+</script>
+</body>
+</html>
