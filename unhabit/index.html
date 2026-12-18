@@ -62,7 +62,7 @@ html[lang=ar] [data-l=ar],html[lang=fr] [data-l=fr]{display:revert}
 </header>
 
 <div class="update" id="upd" hidden>
-  <p id="upd-new" hidden><b><span data-l="ar">نسخة جديدة متوفرة (2.1.0).</span><span data-l="fr">Une nouvelle version est disponible (2.1.0).</span></b>
+  <p id="upd-new" hidden><b><span data-l="ar">نسخة جديدة متوفرة (2.2.0).</span><span data-l="fr">Une nouvelle version est disponible (2.2.0).</span></b>
   <span data-l="ar">نزّلها بالزر أدناه وثبّتها فوق نسختك: تبقى إعداداتك كما هي.</span><span data-l="fr">Téléchargez-la avec le bouton ci-dessous et installez-la par-dessus la vôtre : vos réglages sont conservés.</span></p>
   <p id="upd-ok" hidden><b><span data-l="ar">لديك آخر نسخة ✓</span><span data-l="fr">Vous avez la dernière version ✓</span></b>
   <span data-l="ar">لا حاجة لأي شيء الآن.</span><span data-l="fr">Rien à faire pour le moment.</span></p>
@@ -80,8 +80,8 @@ html[lang=ar] [data-l=ar],html[lang=fr] [data-l=fr]{display:revert}
     <span data-l="ar">تنزيل التطبيق</span><span data-l="fr">Télécharger l'app</span>
   </a>
   <p class="meta">
-    <span data-l="ar">الإصدار 2.1.0 · 38.2 ميغابايت · أندرويد 10 أو أحدث · مجاني</span>
-    <span data-l="fr">Version 2.1.0 · 38,2 Mo · Android 10 ou plus récent · gratuit</span>
+    <span data-l="ar">الإصدار 2.2.0 · 38.2 ميغابايت · أندرويد 10 أو أحدث · مجاني</span>
+    <span data-l="fr">Version 2.2.0 · 38,2 Mo · Android 10 ou plus récent · gratuit</span>
   </p>
 </section>
 
@@ -137,9 +137,9 @@ html[lang=ar] [data-l=ar],html[lang=fr] [data-l=fr]{display:revert}
 <details><summary><span data-l="ar">كيف أحدّث التطبيق؟</span><span data-l="fr">Comment mettre à jour ?</span></summary>
   <p><span data-l="ar">نزّل الملف من هذه الصفحة من جديد وثبّته فوق النسخة الحالية: تبقى كل إعداداتك.</span><span data-l="fr">Retéléchargez le fichier depuis cette page et installez-le par-dessus : tous vos réglages sont conservés.</span></p></details>
 <details><summary><span data-l="ar">كيف أتأكد أن الملف لم يُعدَّل؟</span><span data-l="fr">Comment vérifier que le fichier n'a pas été modifié ?</span></summary>
-  <p><span data-l="ar">بصمة SHA-256 للإصدار 2.1.0:</span><span data-l="fr">Empreinte SHA-256 de la version 2.1.0 :</span><br><code>f5402757580055af040596508ee16ce7b89c7a0f4046b2749ba7fa8d57df66ba</code></p></details>
+  <p><span data-l="ar">بصمة SHA-256 للإصدار 2.2.0:</span><span data-l="fr">Empreinte SHA-256 de la version 2.2.0 :</span><br><code>565897764c50fbb14e7c460ea93cccb740a70aa8b417d96b367fadfb4afd0ccc</code></p></details>
 
-<footer>Tamahal 2.1.0 · <span data-l="ar">صُنع ليساعدك على استعادة وقتك.</span><span data-l="fr">Fait pour vous aider à reprendre votre temps.</span></footer>
+<footer>Tamahal 2.2.0 · <span data-l="ar">صُنع ليساعدك على استعادة وقتك.</span><span data-l="fr">Fait pour vous aider à reprendre votre temps.</span></footer>
 </div>
 <script>
 (function(){
@@ -151,7 +151,7 @@ html[lang=ar] [data-l=ar],html[lang=fr] [data-l=fr]{display:revert}
   document.querySelectorAll('.lang button').forEach(function(b){b.onclick=function(){set(b.dataset.set)}});
   // Ouverte depuis l'app (« Rechercher une mise à jour ») : ?v=<version installée>.
   var m=location.search.match(/[?&]v=(\d+)/);
-  if(m){var latest=16;document.getElementById('upd').hidden=false;
+  if(m){var latest=17;document.getElementById('upd').hidden=false;
     document.getElementById(parseInt(m[1],10)<latest?'upd-new':'upd-ok').hidden=false;}
 })();
 </script>
